@@ -3,7 +3,7 @@ FROM jlesage/baseimage-gui:ubuntu-22.04-v4 AS builder
 
 ARG LOCALE="en-US"
 
-ENV TOR_VERSION_X64="16.0.3"
+ENV TOR_VERSION_X64="16.0.4"
 ENV TOR_VERSION_ARM64="17.0a1"
 
 # automatic; passed in by Docker buildx
